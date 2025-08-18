@@ -18,14 +18,14 @@ const contacts = [
 
 const works = [
   {
-    id: "e3ab19975640",
-    title: "724 Events",
+    id: "e3ab19975642",
+    title: "By Association Only",
     description:
-      "The events agency 724 events wishes to publish the new version of its showcase website. The mission consists of finalising the development of the application by testing all the functionalities and fixing the numerous bugs from previous version.",
-    image: "/works/724-events.webp",
-    tags: ["sass", "javascript", "react", "jest"],
-    code: "https://github.com/MarionCorvez/724-events",
-    demo: "https://724-events-theta.vercel.app/",
+      "By Association Only is an Awwwards / site of the day app that provides multiple challenging & fluid design patterns, such as scroll-based animations, parallax effects, horizontal scroll or conditional rendering of components.",
+    image: "/works/veynd.avif",
+    tags: ["sass", "typescript", "react", "next.js"],
+    code: "https://github.com/MarionCorvez/byassociationonly",
+    demo: "https://byassociationonly.vercel.app/",
   },
   {
     id: "d38a3b8e67c6",
@@ -45,6 +45,26 @@ const works = [
     tags: ["sass", "javascript", "react"],
     code: "https://github.com/MarionCorvez/kasa",
     demo: "https://kasa-eosin.vercel.app/",
+  },
+  {
+    id: "e3ab19975640",
+    title: "724 Events",
+    description:
+      "The events agency 724 events wishes to publish the new version of its showcase website. The mission consists of finalising the development of the application by testing all the functionalities and fixing the numerous bugs from previous version.",
+    image: "/works/724-events.webp",
+    tags: ["sass", "javascript", "react", "jest"],
+    code: "https://github.com/MarionCorvez/724-events",
+    demo: "https://724-events-theta.vercel.app/",
+  },
+  {
+    id: "5b619fe57bca",
+    title: "Nina Carducci",
+    description:
+      "The need is to optimise the existing website of a french photographer, Nina Carducci, after a complete audit without changing structure or technology. The focus is on performances, SEO & accessibility.",
+    image: "/works/ryoji-iwata-medium.webp",
+    tags: ["css", "javascript"],
+    code: "https://github.com/MarionCorvez/nina-carducci",
+    demo: "https://marioncorvez.github.io/nina-carducci/",
   },
   {
     id: "5b619fe57baa",
