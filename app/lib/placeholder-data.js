@@ -31,7 +31,7 @@ const works = [
     id: "e3ab19975643",
     title: "Semmeo",
     description:
-      "Semmeo is a small application developed with Sass and Vanilla JavaScript. With fluid design patterns and modern responsive, the agency has a strong focus on accessibility and performance.",
+      "Semmeo is a new company dedicated on accessibility, green IT and performance. Its small application has been developed with Sass and Vanilla JavaScript, with fluid design patterns and modern responsive.",
     image: "/works/semmeo.avif",
     tags: ["sass", "javascript"],
     code: "https://github.com/MarionCorvez",
