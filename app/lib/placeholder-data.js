@@ -24,15 +24,17 @@ const works = [
       "Dixxit agency wishes to renew its website with WordPress, Sass and Vanilla JavaScript. The mission consists of finding a technical solution, developing the application a strong focus on accessibility, search engine optimisation and performance.",
     image: "/works/dixxit.webp",
     tags: ["sass", "javascript", "php", "wordpress"],
+    code: "https://github.com/MarionCorvez",
     demo: "https://dixxit.fr/",
   },
   {
     id: "e3ab19975643",
     title: "Semmeo",
     description:
-      "Semmeo is a small application developed with Sass and Vanilla JavaScript. With fluid design patterns, the agency has a strong focus on accessibility and performance.",
+      "Semmeo is a small application developed with Sass and Vanilla JavaScript. With fluid design patterns and modern responsive, the agency has a strong focus on accessibility and performance.",
     image: "/works/semmeo.avif",
     tags: ["sass", "javascript"],
+    code: "https://github.com/MarionCorvez",
     demo: "https://semmeo.fr/",
   },
   {
