@@ -21,7 +21,7 @@ const works = [
     id: "e3ab19975644",
     title: "Dixxit",
     description:
-      "Dixxit agency wishes to renew its website with WordPress, Sass and Vanilla JavaScript. The mission consists of finding a technical solution, developing the application a strong focus on accessibility, search engine optimisation and performance.",
+      "Dixxit agency wishes to renew its website with WordPress, Sass and Vanilla JavaScript. The mission consisted of finding a technical solution and developing the application with a strong focus on accessibility and search engine optimisation.",
     image: "/works/dixxit.webp",
     tags: ["sass", "javascript", "php", "wordpress"],
     code: "https://github.com/MarionCorvez",
