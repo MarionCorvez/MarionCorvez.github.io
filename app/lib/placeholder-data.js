@@ -18,6 +18,24 @@ const contacts = [
 
 const works = [
   {
+    id: "e3ab19975644",
+    title: "Dixxit",
+    description:
+      "Dixxit agency wishes to renew its website with WordPress, Sass and Vanilla JavaScript. The mission consists of finding a technical solution, developing the application a strong focus on accessibility, search engine optimisation and performance.",
+    image: "/works/dixxit.webp",
+    tags: ["sass", "javascript", "php", "wordpress"],
+    demo: "https://dixxit.fr/",
+  },
+  {
+    id: "e3ab19975643",
+    title: "Semmeo",
+    description:
+      "Semmeo is a small application developed with Sass and Vanilla JavaScript. With fluid design patterns, the agency has a strong focus on accessibility and performance.",
+    image: "/works/semmeo.avif",
+    tags: ["sass", "javascript"],
+    demo: "https://semmeo.fr/",
+  },
+  {
     id: "e3ab19975642",
     title: "By Association Only",
     description:
