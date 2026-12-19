@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className="theme--anthracite">
       <div className={`${styles.container} flex--center screen`}>
-        <span>© 2024 - Marion Corvez</span>
+        <span>© 2024 - 2027 | Marion Corvez</span>
         <Contact />
         <a
           href="https://www.ecoindex.fr/en/result/?id=773800da-24ad-4d0a-a902-ae508933aacd"
